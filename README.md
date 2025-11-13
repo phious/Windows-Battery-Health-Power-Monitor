@@ -1,4 +1,4 @@
-# ⚡ Battery Health & Power Monitor
+# ⚡ Battery Health & Power Monitor   
 
 A simple yet powerful Windows application that monitors your laptop’s **battery percentage, health, and charge cycles** — all from your **system tray**.  
 
